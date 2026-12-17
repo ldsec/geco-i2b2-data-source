@@ -1,2 +1,6 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+> It is kept read-only for reference. No issues or pull requests will be accepted.
+
 # GeCo i2b2 Data Source Plugin
 
